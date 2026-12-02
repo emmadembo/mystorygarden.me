@@ -6,10 +6,10 @@ It's a plain static site (HTML, CSS and JavaScript), with no build step.
 ## Folder layout
 
 ```
-index.html        the home page
-shop.html         shop page: a card for each product
-privacy.html      privacy policy
-systems/          one page per product (eden.html, arjuna.html, raya.html)
+index.html        the home page (mystorygardens.com/)
+shop/             shop page: a card for each product (/shop/)
+privacy/          privacy policy (/privacy/)
+systems/          one folder per product: eden/, arjuna/, raya/ (/systems/eden/ ...)
 favicon.svg       browser-tab icon
 css/styles.css    all styling (colors and fonts are at the top, under :root)
 css/legal.css     extra styling for legal pages (privacy, etc.)
@@ -21,6 +21,11 @@ js/carousel.js    photo/video carousel on the product pages
 images/           photos and logo (lowercase-hyphenated names, no spaces)
 media/            videos and their poster images
 ```
+
+Each page lives in its own folder as index.html, which keeps addresses clean
+(mystorygardens.com/shop/ instead of /shop.html). Links between pages start with
+"/" (the site root). The old addresses (shop.html, privacy.html, systems/*.html)
+are small redirect pages so existing links keep working.
 
 ## Preview on your computer
 
